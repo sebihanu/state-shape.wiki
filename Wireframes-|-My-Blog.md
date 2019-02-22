@@ -3,6 +3,6 @@
 * Widgetul "Manage blog" - actualizeaza info pentru blog
 * Widgetul "Posts" - listeaza posturile filtrate/ordonate impreuna cu comentariile. 
 Actiuni: 
-1. "Reply"
-2. "Delete comment" - stergere comentarii proprii
-3. "Add/edit/delete post"
+   1. "Reply"
+   2. "Delete comment" - stergere comentarii proprii
+   3. "Add/edit/delete post"
