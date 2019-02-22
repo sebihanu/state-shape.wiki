@@ -1,5 +1,3 @@
-Welcome to the state-shape wiki!
-
 **Wireframes**
 
 * [Dashboard](https://github.com/sebihanu/state-shape/wiki/Wireframes-%7C-Dashboard)
