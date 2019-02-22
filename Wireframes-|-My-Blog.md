@@ -8,4 +8,5 @@ Actiuni:
    3. "Add/edit/delete post"
 
 **Daca acelasi apel de preluare de posturi a mai fost executat (cu aceeasi parametri) din cadrul unui alt widget se vor reutiliza rezultatele**
+
 **TODO de vazut daca la initializarea widgetului vor fi afisate doar prima pagina de comentarii pentru fiecare post sau toate comentariile din state**
