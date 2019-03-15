@@ -25,3 +25,16 @@ https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
 > When you call setState() within componentWillMount() or componentWillRecieveProps() it won’t trigger any additional re-render. React batches the updates.
 >
 > When you return false from shouldComponentUpdate(). This way the render() method is completely skipped along with componentWillUpdate() and componentDidUpdate().
+
+5. https://medium.freecodecamp.org/where-do-i-belong-a-guide-to-saving-react-component-data-in-state-store-static-and-this-c49b335e2a00
+> But this question is actually too simplistic, because there are also two other ways you can store data for use in a component: static and this.
+
+> The Redux store is great for keeping application state rather than UI state. A perfect example is a user’s login status. Many of your components will need access to this information, and as soon as the login status changes, all of those components (the ones that are rendered, at least) will need to be re-rendered with the updated information.
+
+> Redux is also useful for triggering events for which you need access on multiple components or across multiple routes. An example of this would be a login modal, which can be triggered by a multitude of buttons all across your app. Rather than conditionally rendering a modal in a dozen places, you can conditionally render it at the top-level of your app and use a Redux action to trigger it by changing a value in the store.
+
+> The use case for this is to store values for which a change should not trigger a re-render. For example, sockets are a perfect thing to store on this.
+
+> Static methods and properties are rarely used, and should be used for utility functions that all components of a particular type would need.
+
+6. http://jamesknelson.com/5-types-react-application-state/
