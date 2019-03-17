@@ -38,3 +38,16 @@ https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
 > Static methods and properties are rarely used, and should be used for utility functions that all components of a particular type would need.
 
 6. http://jamesknelson.com/5-types-react-application-state/
+7. https://hackernoon.com/shape-your-redux-store-like-your-database-98faa4754fd5
+
+> If you’re storing some data where each item has an id, you could shape your store as an Object or as an Array of Objects.
+> Array of flat objects [{values}]:
+> This is the most common one by far that I’ve seen. It makes iteration easy and you can store your data in a particular order, but you cant access a specific item by id or name without iterating and filtering
+
+> Object keyed on id {id: {values}}:
+> This gives you fast O(1) access to each item, but you cant easily access the id of a given item while you’re iterating using Object.values()
+
+> Structure it like a database of rows indexed by id
+> On our journey implementing a large redux app at Monadical, we stumbled upon a different approach that gives us the benefit of both easy iteration with Object.values(state.categories), and fast O(1) access to individual items:
+
+> Further reading
