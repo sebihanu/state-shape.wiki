@@ -50,4 +50,4 @@ https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
 > Structure it like a database of rows indexed by id
 > On our journey implementing a large redux app at Monadical, we stumbled upon a different approach that gives us the benefit of both easy iteration with Object.values(state.categories), and fast O(1) access to individual items:
 
-> Further reading
+> Further reading ...
