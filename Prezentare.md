@@ -51,3 +51,7 @@ https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
 > On our journey implementing a large redux app at Monadical, we stumbled upon a different approach that gives us the benefit of both easy iteration with Object.values(state.categories), and fast O(1) access to individual items:
 
 > Further reading ...
+
+Discutii:
+
+[#1385: What are the disadvantages of storing all your state in a single immutable atom?](https://github.com/reduxjs/redux/issues/1385#issuecomment-182662009)
