@@ -21,3 +21,5 @@ The basic concepts of normalizing data are:
 [normalizr API](https://github.com/paularmstrong/normalizr/blob/master/docs/api.md)
 
 [updating-normalized-data](https://redux.js.org/recipes/structuring-reducers/updating-normalized-data#managing-normalized-data)
+
+https://github.com/gaearon/todos
