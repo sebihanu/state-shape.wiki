@@ -1,5 +1,3 @@
-* Organizare state
-
 https://redux.js.org/faq/organizing-state
 1. ce salvez in Redux, ce salvez in state-ul componentei
 2. Reguli pentru a stabili ce tipuri de date sa pun in Redux
