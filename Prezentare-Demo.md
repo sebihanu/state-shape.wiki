@@ -3,4 +3,14 @@
 * Imi propun sa cachez (cat mai mult timp) datele care vin din exterior, iar daca se adauga/modifica sa le invalidez/resetez. Daca entitatile se modifica pe server, trebuie sa fiu notificat si sa actualizez store-ul redux
 * Daca entitatile sunt sterse pe server, pe client ma intereseaza cel putin sa actualizez referinta unde este entitatea folosita
 * Componentele trebuie sa fie independente (si intre ele si fata de redux). Librarii de componente. Portal.
-* 
+
+DEMO
+* reduxApiMiddleware + actions/thunks
+  * in thunks verific daca datele sunt in redux 
+  * pentru liste retin ordinea elementelor intr-un obiect cu cheia = un string serializat pe baza criteriilor de filtrare/ordonare
+  * apiType = 'list' / 'command'
+  * key - generat in actions si folosit in reducers
+  * commandCallback
+  * normalize pentru load_list, load_entity. schemas.js
+* reducers
+  * entities reducer - merge strategy
