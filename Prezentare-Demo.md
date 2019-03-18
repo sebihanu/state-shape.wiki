@@ -15,3 +15,6 @@ DEMO
 * reducers
   * entities reducer - merge strategy. TODO benchmark pentru lodash.merge
   * reducer pentru listele care retin ordinea pentru invalidarea lor
+
+TODOS:
+* strategii de actualizare a datelor normalizate
