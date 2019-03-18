@@ -16,6 +16,8 @@ The basic concepts of normalizing data are:
 
 > Note that a normalized state structure generally implies that more components are connected and each component is responsible for looking up its own data, as opposed to a few connected components looking up large amounts of data and passing all that data downwards. As it turns out, having connected parent components simply pass item IDs to connected children is a good pattern for optimizing UI performance in a React Redux application, so keeping state normalized plays a key role in improving performance.
 
+https://stackoverflow.com/questions/37264415/how-to-optimize-small-updates-to-props-of-nested-component-in-react-redux
+
 [normalizr](https://github.com/paularmstrong/normalizr)
 
 [normalizr API](https://github.com/paularmstrong/normalizr/blob/master/docs/api.md)
