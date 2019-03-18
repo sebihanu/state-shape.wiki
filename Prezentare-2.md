@@ -22,4 +22,5 @@ The basic concepts of normalizing data are:
 
 [updating-normalized-data](https://redux.js.org/recipes/structuring-reducers/updating-normalized-data#managing-normalized-data)
 
+https://github.com/reduxjs/redux/tree/master/examples/real-world
 https://github.com/gaearon/todos
