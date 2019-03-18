@@ -13,4 +13,5 @@ DEMO
   * commandCallback
   * normalize pentru load_list, load_entity. schemas.js
 * reducers
-  * entities reducer - merge strategy
+  * entities reducer - merge strategy. TODO benchmark pentru lodash.merge
+  * reducer pentru listele care retin ordinea pentru invalidarea lor
