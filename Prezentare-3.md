@@ -1,0 +1,1 @@
+[mapStateToProps](https://react-redux.js.org/using-react-redux/connect-mapstate)
