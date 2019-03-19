@@ -36,8 +36,8 @@ https://stackoverflow.com/questions/37264415/how-to-optimize-small-updates-to-pr
 
 [normalizr API](https://github.com/paularmstrong/normalizr/blob/master/docs/api.md)
 
-[updating-normalized-data](https://redux.js.org/recipes/structuring-reducers/updating-normalized-data#managing-normalized-data)
-
 https://github.com/reduxjs/redux/tree/master/examples/real-world
 
 https://github.com/gaearon/todos
+
+[updating-normalized-data](https://redux.js.org/recipes/structuring-reducers/updating-normalized-data#managing-normalized-data)
