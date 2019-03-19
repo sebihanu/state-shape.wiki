@@ -4,7 +4,7 @@
 * How do I organize nested or duplicate data in my state?
 
 ### https://medium.com/@dan_abramov/you-might-not-need-redux-be46360cf367
-Redux = complexitate. Merita compromisul ?
+Redux worth the trade off ?
 
 4. https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c
 > Think of a component library that you want to share across projects, where all the components are self-contained and independent. You really don’t want to have a state container as a dependency here.
