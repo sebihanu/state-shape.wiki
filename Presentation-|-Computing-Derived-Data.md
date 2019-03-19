@@ -1,10 +1,30 @@
-[mapStateToProps](https://react-redux.js.org/using-react-redux/connect-mapstate)
+### [mapStateToProps](https://react-redux.js.org/using-react-redux/connect-mapstate)
+> Let mapStateToProps Reshape the Data from the Store
+>
+> Use Selector Functions to Extract and Transform Data
+>
+> mapStateToProps Functions Should Be Fast
+>
 
-[should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree](https://redux.js.org/faq/react-redux#should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree)
+**Performance**
 
-[Reselect](https://github.com/reduxjs/reselect)
+> mapStateToProps Functions Should Be Pure and Synchronous
+>
+> Return Values Determine If Your Component Re-Renders
+>
+> Only Return New Object References If Needed
+>
+> Only Perform Expensive Operations When Data Changes
 
-[computing-derived-data](https://redux.js.org/recipes/computing-derived-data)
+**Behavior**
+> mapStateToProps Will Not Run if the Store State is the Same
+> 
+> The Number of Declared Arguments Affects Behavior - you should not add the ownProps argument unless you actually need to use it
 
-https://github.com/toomuchdesign/re-reselect
+### [should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree](https://redux.js.org/faq/react-redux#should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree)
+
+### [computing-derived-data](https://redux.js.org/recipes/computing-derived-data)
+> [Reselect](https://github.com/reduxjs/reselect)
+>
+> https://github.com/toomuchdesign/re-reselect
 
