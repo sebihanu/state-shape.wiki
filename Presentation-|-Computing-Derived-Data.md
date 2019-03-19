@@ -21,12 +21,12 @@
 > 
 > The Number of Declared Arguments Affects Behavior - you should not add the ownProps argument unless you actually need to use it
 
-### [should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree](https://redux.js.org/faq/react-redux#should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree)
-
 ### [computing-derived-data](https://redux.js.org/recipes/computing-derived-data)
 > [Reselect](https://github.com/reduxjs/reselect)
 >
 > https://github.com/toomuchdesign/re-reselect
+
+### [should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree](https://redux.js.org/faq/react-redux#should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree)
 
 ### Performance tip
 
