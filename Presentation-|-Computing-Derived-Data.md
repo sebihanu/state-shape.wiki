@@ -28,3 +28,7 @@
 >
 > https://github.com/toomuchdesign/re-reselect
 
+### Performance tip
+
+[initialprops](https://twitter.com/dan_abramov/status/719971882280361985?lang=en)
+
