@@ -18,6 +18,8 @@
   * entities reducer - merge strategy. TODO benchmark pentru lodash.merge
   * reducer pentru listele care retin ordinea pentru invalidarea lor
 
+https://github.com/sebihanu/state-shape/tree/presentation-0319
+
 ### TODOS:
 * strategii de actualizare a datelor normalizate https://github.com/tommikaikkonen/redux-orm
 * https://redux.js.org/recipes/using-immutablejs-with-redux
