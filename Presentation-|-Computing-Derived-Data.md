@@ -25,6 +25,8 @@
 > [Reselect](https://github.com/reduxjs/reselect)
 >
 > https://github.com/toomuchdesign/re-reselect
+>
+> https://github.com/toomuchdesign/re-reselect/blob/master/examples/2-avoid-selector-factories.md
 
 ### [should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree](https://redux.js.org/faq/react-redux#should-i-only-connect-my-top-component-or-can-i-connect-multiple-components-in-my-tree)
 
