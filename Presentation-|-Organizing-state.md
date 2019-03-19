@@ -66,7 +66,7 @@
 
 > Further reading ...
 
-Discussions:
+### Discussions:
 
 [#1385: What are the disadvantages of storing all your state in a single immutable atom?](https://github.com/reduxjs/redux/issues/1385#issuecomment-182662009)
 > https://github.com/reduxjs/redux/issues/1385#issuecomment-182662009
