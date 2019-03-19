@@ -31,6 +31,7 @@
 
 https://stackoverflow.com/questions/37264415/how-to-optimize-small-updates-to-props-of-nested-component-in-react-redux
 
+### Normalizing Nested Data
 [normalizr](https://github.com/paularmstrong/normalizr)
 
 [normalizr API](https://github.com/paularmstrong/normalizr/blob/master/docs/api.md)
@@ -38,4 +39,5 @@ https://stackoverflow.com/questions/37264415/how-to-optimize-small-updates-to-pr
 [updating-normalized-data](https://redux.js.org/recipes/structuring-reducers/updating-normalized-data#managing-normalized-data)
 
 https://github.com/reduxjs/redux/tree/master/examples/real-world
+
 https://github.com/gaearon/todos
