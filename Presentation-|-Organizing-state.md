@@ -68,7 +68,7 @@
 
 ### Discussions:
 
-[#1385: What are the disadvantages of storing all your state in a single immutable atom?](https://github.com/reduxjs/redux/issues/1385#issuecomment-182662009)
+[1385: What are the disadvantages of storing all your state in a single immutable atom?](https://github.com/reduxjs/redux/issues/1385#issuecomment-182662009)
 > https://github.com/reduxjs/redux/issues/1385#issuecomment-182662009
 >
 > One thing to note is that we don’t intend Redux to be used for all state. Just whatever seems significant to the app. I would argue inputs and animation state should be handled by React (or another ephemeral state abstraction). Redux works better for things like fetched data and locally modified models.
