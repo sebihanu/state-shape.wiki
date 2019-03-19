@@ -1,4 +1,4 @@
-**Wireframes**
+**Presentation**
 
 * [Dashboard](https://github.com/sebihanu/state-shape/wiki/Wireframes-%7C-Dashboard)
 * [My blog](https://github.com/sebihanu/state-shape/wiki/Wireframes-%7C-My-Blog)
